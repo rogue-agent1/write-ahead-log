@@ -1,5 +1,11 @@
 # wal-log
-Write-Ahead Log. Zero dependencies.
+
+Write-Ahead Log for crash recovery.""".
+
+Zero dependencies. Python 3.8+.
+
+## Usage
+
 ```bash
-python3 wal_log.py
+python3 wal_log.py --help
 ```
