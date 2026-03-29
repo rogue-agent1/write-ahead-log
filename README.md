@@ -1,13 +1,9 @@
-# Write-Ahead Log
+# write-ahead-log
 
-Write-Ahead Log — zero-dependency, single-file Python CLI.
+Write-ahead log for crash recovery. Single-file Python CLI, zero dependencies.
 
 ## Usage
 
 ```bash
-python3 wal_log.py --help
+python3 wal_log.py
 ```
-
-## License
-
-MIT
