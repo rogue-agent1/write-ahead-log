@@ -1,6 +1,6 @@
-# wal-log
+# Write-Ahead Log
 
-Write-ahead log implementation for crash recovery in databases
+Write-Ahead Log — zero-dependency, single-file Python CLI.
 
 ## Usage
 
@@ -8,7 +8,6 @@ Write-ahead log implementation for crash recovery in databases
 python3 wal_log.py --help
 ```
 
-## Features
+## License
 
-- Zero dependencies (Python 3.8+ stdlib only)
-- Single file implementation
+MIT
